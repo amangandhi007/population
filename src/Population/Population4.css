@@ -1,0 +1,110 @@
+/* ===== GLOBAL ===== */
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ===== HEADING ===== */
+h2 {
+  letter-spacing: 0.5px;
+}
+
+/* ===== SEARCH BAR ===== */
+input.form-control {
+  border-radius: 30px;
+  padding: 14px 22px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+  border-color: #0d6efd;
+}
+
+/* ===== STATE CARD ===== */
+.state-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  background: #fff;
+}
+
+.state-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== CARD IMAGE ===== */
+.state-card img {
+  transition: transform 0.4s ease;
+}
+
+.state-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===== CARD BODY ===== */
+.state-card .card-body {
+  padding: 16px;
+}
+
+.state-card h6 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+  border: none;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== MODAL HEADER ===== */
+.modal-header {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* ===== MODAL IMAGE ===== */
+.modal-body img {
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== STATS BOX ===== */
+.modal-body .bg-light {
+  background: linear-gradient(135deg, #ffffff, #f1f3f6) !important;
+  border-radius: 14px;
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+
+.modal-body .bg-light:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #e9f2ff, #ffffff) !important;
+}
+
+/* ===== NO RESULT TEXT ===== */
+.text-danger {
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+  h2 {
+    font-size: 20px;
+  }
+
+  .modal-body img {
+    height: 220px !important;
+  }
+}
+.row.g-4 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.state-card {
+  height: 100%;
+}
